@@ -1,0 +1,11 @@
+build:
+  version: "3.0"
+
+cards:
+  message: "welcome to eazyBank cards related prod APIs"
+  contactDetails:
+    name: "milad azizi - prod lead"
+    email: "milad@eazyBank.com"
+  onCallSupport:
+    - (0443)386-4773
+    - (0443)385-9325

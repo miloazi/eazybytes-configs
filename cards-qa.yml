@@ -1,0 +1,11 @@
+build:
+  version: "2.0"
+
+cards:
+  message: "welcome to eazyBank cards related QA APIs"
+  contactDetails:
+    name: "farhad nazari - QA lead"
+    email: "farhad@eazyBank.com"
+  onCallSupport:
+    - (021)555-3356
+    - (021)555-9120

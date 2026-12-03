@@ -1,0 +1,11 @@
+build:
+  version: "3.0"
+
+loans:
+  message: "welcome to eazyBank loans related prod APIs"
+  contactDetails:
+    name: "reza malekesh - prod lead"
+    email: "reza@eazyBank.com"
+  onCallSupport:
+    - (0441)901-4458
+    - (0441)901-5568

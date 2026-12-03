@@ -1,0 +1,11 @@
+build:
+  version: "1.0"
+
+loans:
+  message: "welcome to eazyBank loans related APIs"
+  contactDetails:
+    name: "vladimir putin - developer"
+    email: "putin@eazyBank.com"
+  onCallSupport:
+    - (221)221-7013
+    - (221)221-4214

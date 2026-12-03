@@ -1,0 +1,13 @@
+build:
+  version: "3.0"
+
+
+accounts:
+  message: "welcome to eazyBank accounts related prod APIs"
+  contactDetails:
+    name: "madan reddy - prod lead"
+    email: "madan@eazyBank.com"
+  onCallSupport:
+    -(666)265-8324
+    -(666)265-2384
+

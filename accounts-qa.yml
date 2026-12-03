@@ -1,0 +1,12 @@
+build:
+  version: "2.0"
+
+
+accounts:
+  message: "welcome to eazyBank accounts related QA APIs"
+  contactDetails:
+    name: "smith ray - QA lead"
+    email: "smith@eazyBank.com"
+  onCallSupport:
+    - (666)265-3765
+    - (666)734-8371

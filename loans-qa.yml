@@ -1,0 +1,11 @@
+build:
+  version: "2.0"
+
+loans:
+  message: "welcome to eazyBank loans related QA APIs"
+  contactDetails:
+    name: "amin malekesh - QA lead"
+    email: "amin@eazyBank.com"
+  onCallSupport:
+    - (0441)901-7192
+    - (0441)901-3889

@@ -1,0 +1,11 @@
+build:
+  version: "1.0"
+
+cards:
+  message: "welcome to eazyBank cards related APIs"
+  contactDetails:
+    name: "donald trump - developer"
+    email: "trump@eazyBank.com"
+  onCallSupport:
+    - (333)155-1634
+    - (333)123-6745
