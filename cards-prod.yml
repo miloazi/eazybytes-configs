@@ -2,7 +2,7 @@ build:
   version: "3.0"
 
 cards:
-  message: "welcome to eazyBank cards related web_hook APIs"
+  message: "welcome to eazyBank cards related hookdeck APIs"
   contactDetails:
     name: "milad azizi - prod lead"
     email: "milad@eazyBank.com"
