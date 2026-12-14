@@ -2,7 +2,7 @@ build:
   version: "1.0"
 
 accounts:
-  message: "welcome to eazyBank accounts related APIs"
+  message: "welcome to eazyBank accounts docker APIs"
   contactDetails:
     name: "john doe - developer"
     email: "john@eazyBank.com"
